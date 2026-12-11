@@ -1,0 +1,5 @@
+"step","time","srcref","expression","key","variable","old","new"
+2,"2026-12-11 12:12:41 CET",NA,"impute_pmm(kmi ~ hoyde + vekt)",2,"kmi",NA,"23.4"
+2,"2026-12-11 12:12:41 CET",NA,"impute_pmm(kmi ~ hoyde + vekt)",5,"kmi",NA,"23.3"
+2,"2026-12-11 12:12:41 CET",NA,"impute_pmm(kmi ~ hoyde + vekt)",8,"kmi",NA,"22.7"
+2,"2026-12-11 12:12:41 CET",NA,"impute_pmm(kmi ~ hoyde + vekt)",9,"kmi",NA,"22.2"
